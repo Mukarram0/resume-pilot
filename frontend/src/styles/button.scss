@@ -1,0 +1,31 @@
+.button {
+    border: none;
+    outline: none;
+    padding-inline: 1rem;
+    padding-block: 0.75rem;
+    border-radius: 0.5rem;
+    cursor: pointer;
+    font-size: 0.95rem;
+    font-weight: 600;
+
+    transition: background-color 0.2s ease,
+                transform 0.2s ease;
+
+    &.primary-button {
+        color: #152424;
+        background-color: var(--primary-color);
+
+        &:hover {
+            background-color: var(--hover-color);
+        }
+    }
+
+    &:focus-visible {
+        outline: 2px solid var(--primary-color);
+        outline-offset: 3px;
+    }
+
+    &:active {
+        transform: scale(0.95);
+    }
+}

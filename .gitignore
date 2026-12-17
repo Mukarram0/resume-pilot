@@ -1,0 +1,30 @@
+
+# Dependencies
+node_modules/
+
+# Environment variables and credentials
+.env
+.env.*
+!.env.example
+atlas-credentials.env
+
+# Build output
+dist/
+build/
+coverage/
+
+# Log files
+*.log
+logs/
+
+# Editor settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp

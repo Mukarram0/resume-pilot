@@ -1,0 +1,31 @@
+@use './styles/button.scss' as button;
+:root {
+    --bg-color: #191D20;
+    --card-color: #23292D;
+    --primary-color: #7DA5A3;
+    --hover-color: #88B0AD;
+    --input-color: #2D353A;
+    --text-color: #DCE3E5;
+    --secondary-text: #9AA9AD;
+    --border-color: #718087;
+}
+input, textarea, button {
+    font-family: inherit;
+}
+
+html {
+    color-scheme: dark;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body,#root
+{
+    width: 100%;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
